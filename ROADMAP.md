@@ -10,16 +10,8 @@ This file is generated from the registry in `src/opensuite/ui/Unbuilt.java`, whi
 
 | Feature | Reference |
 |---|---|
-| Installed > Python and Ruby extensions | `OT-EXT-RUNTIMES` |
-| Store > Installing an add-on from inside the suite | `OT-EXT-STORE` |
 | Custom scan checks > Running saved checks during an audit | `OT-EXT-SCANCHECK` |
 | Script library > Running saved scripts from the tools | `OT-EXT-SCRIPTS` |
-
-## Decoder
-
-| Feature | Reference |
-|---|---|
-| Encoding as brotli | `OT-DECODER-BROTLI` |
 
 ## Android device
 
@@ -58,4 +50,4 @@ All of these are on one page: Dashboard > New scan > Scan configuration, with Cu
 | Discovery logic > Click all pointer clickable elements, and Application uses fragments for routing | `OT-SCAN-CLICKS` |
 | JavaScript analysis > Static analysis, missing site resources and the two time limits | `OT-SCAN-JAVASCRIPT` |
 
-28 open items.
+25 open items.
